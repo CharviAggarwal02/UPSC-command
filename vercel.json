@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "npm ci --workspace frontend --include=dev",
+  "buildCommand": "VITE_API_URL=/api npm --workspace frontend run build",
+  "outputDirectory": "frontend/dist",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://upsc-command.onrender.com/api/:path*"
+    }
+  ]
+}

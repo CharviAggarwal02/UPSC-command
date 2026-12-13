@@ -1,0 +1,127 @@
+﻿.notes-page.content {
+  padding-block: 0 40px;
+  background: radial-gradient(ellipse at 97% 100%, #d9b4f6 0%, transparent 48%),
+    linear-gradient(150deg, #f8f2fd, #eee3fa 60%, #f7edfd);
+  min-height: 100vh;
+}
+.notes-hero.study-timer-hero {
+  margin-inline: -16px;
+  margin-bottom: 12px;
+  min-height: 244px;
+  gap: 22px 12px;
+  padding: 22px 16px 36px;
+  border-radius: 0 0 22px 22px;
+  background: #f2e8fc;
+}
+.notes-hero.study-timer-hero::before {
+  background: linear-gradient(94deg, #f8f1fd 23%, #f3eafa 40%, #e9d4faf2 47%, #b181e347 67%),
+    url("./study-timer-sunset.png") right 61% / 63% auto no-repeat;
+}
+.notes-hero .study-timer-heading h1 { color: #171234; }
+.notes-hero .study-timer-intro p {
+  margin-block: 12px 0;
+  max-width: none;
+  color: #39284c;
+}
+.notes-hero .study-timer-intro p::after {
+  display: block;
+  width: 104px;
+  height: 5px;
+  margin-top: 8px;
+  border-top: 3px solid #9a49d8;
+  border-radius: 50%;
+  content: "";
+  transform: rotate(-3deg);
+}
+.notes-hero .date-range-control { align-self: start; }
+.notes-page .notes-manager {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, .93fr) minmax(0, 1.07fr);
+  align-items: stretch;
+  gap: 14px;
+}
+.notes-manager .panel {
+  padding: clamp(15px, 2vw, 24px);
+  border: 1px solid #fff;
+  border-radius: 17px;
+  background: #fbf4ffdd;
+  box-shadow: 0 12px 28px #653fa417;
+}
+.notes-panel-heading { display: flex; align-items: center; min-width: 0; gap: 10px; }
+.notes-panel-heading h2 { margin: 0; color: #20143b; font: 800 17px/1.2 Manrope, sans-serif; }
+.notes-panel-heading p { margin: 4px 0 0; color: #5c4c71; font-size: 11px; }
+.notes-panel-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 39px;
+  height: 39px;
+  border-radius: 12px;
+  background: linear-gradient(140deg, #ecd5ff, #d7aff9);
+  color: #49216c;
+}
+.notes-panel-icon svg { width: 21px; height: 21px; }
+.notes-create-icon { background: linear-gradient(145deg, #ad6ee0, #6e34bc); color: #fff; }
+.notes-manager .notes-form { margin-top: 20px; gap: 12px; }
+.notes-manager .notes-form > label, .notes-content-field > label { color: #35254c; font-size: 12px; font-weight: 700; }
+.notes-manager .notes-form :is(input, select, textarea), .notes-search, .notes-filter-field select {
+  border: 1px solid #d9caea;
+  border-radius: 10px;
+  background: #fcf7ff;
+  color: #2e2246;
+  font-size: 13px;
+}
+.notes-subject-picker { position: relative; width: min(100%, 245px); }
+.notes-subject-picker svg { position: absolute; top: 50%; left: 11px; transform: translateY(-50%); pointer-events: none; }
+.notes-manager .notes-subject-picker select { min-height: 40px; max-width: none; padding-left: 36px; }
+.notes-content-field > label { display: block; margin-bottom: 7px; }
+.notes-writing-area { overflow: hidden; border: 1px solid #d9caea; border-radius: 10px; background: #fcf7ff; }
+.notes-writing-area:focus-within { border-color: #935bc4; }
+.notes-format { display: flex; flex-wrap: wrap; gap: 4px; padding: 4px 7px; border-bottom: 1px solid #e4d7ef; }
+.notes-format button, .notes-filter {
+  display: inline-grid;
+  place-items: center;
+  width: 31px;
+  height: 31px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: #40255d;
+  cursor: pointer;
+}
+.notes-format button:hover, .notes-filter[aria-expanded="true"] { background: #ecdafb; }
+.notes-format svg { width: 16px; height: 16px; }
+.notes-manager .notes-writing-area textarea { display: block; border: 0; border-radius: 0; min-height: 105px; box-shadow: none; }
+.notes-manager .notes-form :is(input, select):focus, .notes-search:focus-within { border-color: #935bc4; box-shadow: 0 0 0 2px #b784ee38; }
+.notes-form-actions :is(.subject-add-button, .subject-cancel-button) { display: inline-flex; align-items: center; gap: 7px; min-height: 39px; font-size: 12px; }
+.notes-form-actions .subject-add-button { background: linear-gradient(110deg, #9347db, #542594); color: #fff; }
+.notes-form-actions .subject-cancel-button { background: #fcf7ff; color: #412b60; }
+.notes-library-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.notes-search-tools { display: flex; flex: 1 1 170px; justify-content: flex-end; gap: 7px; }
+.notes-search { display: flex; align-items: center; gap: 7px; width: min(100%, 200px); padding: 0 9px; }
+.notes-search input { width: 100%; min-width: 0; padding: 8px 0; outline: none; border: 0; background: transparent; color: inherit; font: inherit; }
+.notes-filter { flex: 0 0 auto; width: 36px; height: 36px; border: 1px solid #d9caea; background: #fcf7ff; }
+.notes-filter-field { display: flex; align-items: center; justify-content: flex-end; gap: 8px; margin-top: 12px; color: #4a355f; font-size: 12px; font-weight: 700; }
+.notes-filter-field select { max-width: 180px; padding: 6px; }
+.notes-empty { display: grid; justify-items: center; align-content: center; gap: 8px; min-height: 270px; padding-block: 24px; text-align: center; color: #301f49; }
+.notes-empty-art { display: grid; place-items: center; width: 140px; height: 104px; margin-bottom: 8px; border-radius: 60% 40% 54% 46%; background: radial-gradient(ellipse, #e7cafb, #f4e6ff 65%, transparent 72%); }
+.notes-empty-art svg { width: 64px; height: 64px; color: #7440a8; fill: #f8ecff; stroke-width: 1.35; filter: drop-shadow(0 8px 8px #6f38ab3b); transform: rotate(-9deg); }
+.notes-empty h3, .notes-empty p { margin: 0; }
+.notes-empty h3 { font: 800 17px Manrope, sans-serif; }
+.notes-empty p, .notes-list-status { font-size: 13px; color: #604d74; }
+.notes-manager .saved-note { margin-top: 12px; background: #fdf8ff; border-color: #e6d9f2; }
+.notes-manager .note-action { font-size: 11px; }
+.notes-manager .saved-note-content { font-size: 13px; }
+@media (max-width: 900px) {
+  .notes-page .notes-manager { grid-template-columns: minmax(0, 1fr); }
+  .notes-hero.study-timer-hero { margin-inline: 0; }
+}
+@media (max-width: 620px) {
+  .notes-hero.study-timer-hero::before {
+    background: linear-gradient(90deg, #f8f1fdf2, #f1e4fbcc 66%, #e9d4fa88),
+      url("./study-timer-sunset.png") right center / auto 100% no-repeat;
+  }
+  .notes-search-tools { justify-content: flex-start; }
+}
+.notes-manager .saved-note-content blockquote { margin: 4px 0; padding-left: 9px; border-left: 2px solid #b885e7; }

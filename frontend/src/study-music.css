@@ -1,0 +1,146 @@
+.dashboard-route[data-inactive] .command-dashboard {
+  min-height: 0;
+  background: none;
+}
+
+.dashboard-route[data-inactive] .command-content { display: block; margin: 0; padding: 0; }
+.dashboard-route[data-inactive] .command-hero,
+.dashboard-route[data-inactive] .command-content > :not(.study-music, .study-music-corner) { display: none; }
+
+.dashboard-route[data-inactive] .study-music {
+  position: fixed;
+  z-index: 15;
+  right: 16px;
+  bottom: 72px;
+  width: min(405px, calc(100vw - 32px));
+}
+
+.dashboard-route[data-inactive] .study-music[data-expanded="false"] {
+  height: 1px;
+  clip-path: inset(50%);
+  pointer-events: none;
+}
+
+.dashboard-route[data-inactive] .study-music-controls {
+  max-height: calc(100dvh - 174px);
+  overflow: auto;
+}
+
+.command-dashboard .study-music-corner {
+  position: fixed;
+  display: grid;
+  place-items: center;
+  z-index: 15;
+  right: 16px;
+  bottom: 16px;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  border: 1px solid #8268a3;
+  border-radius: 16px;
+  background: #392553;
+  color: #e3f7ed;
+  box-shadow: 0 6px 16px #170b2c55;
+}
+
+.command-dashboard .study-music-corner:hover { background: #51366e; }
+
+.study-music {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #59436d;
+  border-radius: 20px;
+  background: #231a33;
+  color: #f6edff;
+  color-scheme: dark;
+  box-shadow: 0 10px 26px #0d081d30;
+}
+
+.study-music-controls {
+  padding: 0 18px 18px;
+  border-top: 1px solid #4c395d;
+}
+
+.study-music-controls[inert] {
+  position: absolute;
+  inset: 100% 0 auto;
+  clip-path: inset(50%);
+  pointer-events: none;
+}
+.study-music form, .study-music-files, .study-music-player { display: grid; gap: 8px; margin-top: 14px; }
+.study-music label { font-size: 13px; font-weight: 600; }
+
+.study-music-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.study-music :is(input[type="url"], select) {
+  min-width: 0;
+  min-height: 42px;
+  padding: 8px 10px;
+  border: 1px solid #655376;
+  border-radius: 8px;
+  background: #21182d;
+  color: #fff;
+  font: inherit;
+}
+
+.study-music input[type="url"] { flex: 1 1 210px; }
+.study-music input::placeholder { color: #d0c3db; }
+.study-music :is(button, a) {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 42px;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: #e4cbff;
+  color: #382052;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.study-music-actions a {
+  background: #d9f4e6;
+  color: #184f3d;
+}
+
+.study-music .study-music-toggle {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 14px;
+  width: 100%;
+  min-height: 82px;
+  padding: 14px 18px;
+  border-radius: 0;
+  background: linear-gradient(105deg, #35234e, #302342 64%, #263c3c);
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.study-music-toggle:hover .study-music-expand { background: #ffffff30; }
+.study-music :is(button, a, input, select):focus-visible { outline: 2px solid #c9aaff; outline-offset: -2px; }
+.study-music-mark, .study-music-expand { display: grid; place-items: center; }
+.study-music-mark { width: 46px; height: 46px; border-radius: 15px; background: #d9f4e6; color: #1d5745; }
+.study-music-expand { width: 34px; height: 34px; border-radius: 50%; background: #ffffff20; }
+.study-music-toggle[aria-expanded="true"] .study-music-expand svg { rotate: 180deg; }
+.study-music-heading { display: grid; gap: 3px; }
+.study-music-heading strong { font-size: 20px; line-height: 1.2; }
+.study-music-heading span { color: #ded1ed; font-size: 12px; font-weight: 500; }
+
+.study-music input[type="file"], .study-music audio { max-width: 100%; }
+.study-music input[type="file"]::file-selector-button {
+  margin-right: 8px;
+  padding: 7px 10px;
+  border: 1px solid #665076;
+  border-radius: 8px;
+  background: #352645;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.study-music audio { width: 100%; }
+.study-music-spotify { display: block; margin-top: 14px; border: 0; border-radius: 12px; }
+.study-music p { margin-block: 0; color: #ded1ed; font-size: 12px; }

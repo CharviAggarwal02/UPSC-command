@@ -1,0 +1,1 @@
+ALTER TABLE "User" ADD COLUMN "studyPlaylistUrl" VARCHAR(1500);

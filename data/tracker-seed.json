@@ -1,0 +1,1315 @@
+{
+  "sourceWorkbook": "UPSC_Polity_History_Revision_Tracker_Dec2026_Jan2027.xlsx",
+  "dateRange": {
+    "start": "2026-12-07",
+    "end": "2027-01-31"
+  },
+  "topics": [
+    {
+      "sourceNo": 1,
+      "subject": "POLITY",
+      "topic": "Constitutional history",
+      "coverage": "Regulating Act 1773; Pitt's India Act; Charter Acts; GOI Acts 1858, 1909, 1919, 1935; Independence Act 1947",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 2,
+      "subject": "POLITY",
+      "topic": "Constitution-making",
+      "coverage": "Constituent Assembly; committees; sources; salient features; nature of Constitution",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 3,
+      "subject": "POLITY",
+      "topic": "Preamble & Union",
+      "coverage": "Preamble keywords, objectives, amendments and cases; Union and territory; state reorganisation",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 4,
+      "subject": "POLITY",
+      "topic": "Citizenship",
+      "coverage": "Constitutional provisions; Citizenship Act; acquisition, termination, OCI",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 5,
+      "subject": "POLITY",
+      "topic": "Fundamental Rights I",
+      "coverage": "Articles 12–18; State; equality; non-discrimination; equal opportunity; untouchability; titles",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 6,
+      "subject": "POLITY",
+      "topic": "Fundamental Rights II",
+      "coverage": "Articles 19–22; freedoms; reasonable restrictions; criminal protections; life and liberty; arrest",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 7,
+      "subject": "POLITY",
+      "topic": "Weekly Polity review",
+      "coverage": "Revise Days 1–6; 50–75 MCQs; PYQs; error log",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 8,
+      "subject": "POLITY",
+      "topic": "Fundamental Rights III",
+      "coverage": "Articles 23–24; 25–28; 29–30; exploitation, religion, cultural and educational rights",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 9,
+      "subject": "POLITY",
+      "topic": "Remedies & writs",
+      "coverage": "Article 32; writs; constitutional remedies; judicial review; basic structure; landmark cases",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 10,
+      "subject": "POLITY",
+      "topic": "DPSP & Duties",
+      "coverage": "Articles 36–51; classification; implementation; FR conflict; Article 51A; amendments",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 11,
+      "subject": "POLITY",
+      "topic": "Amendment procedure",
+      "coverage": "Article 368; types and procedure; major amendments; basic structure doctrine",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 12,
+      "subject": "POLITY",
+      "topic": "President & Vice-President",
+      "coverage": "Election, qualifications, term, impeachment, powers, ordinances, pardoning power",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 13,
+      "subject": "POLITY",
+      "topic": "PM & Council of Ministers",
+      "coverage": "Appointment; powers; responsibility; Cabinet committees; Attorney General",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 14,
+      "subject": "POLITY",
+      "topic": "Parliament I",
+      "coverage": "Lok Sabha/Rajya Sabha; composition; qualifications; presiding officers; sessions; privileges",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 15,
+      "subject": "POLITY",
+      "topic": "Parliament II",
+      "coverage": "Bills; money/financial bills; joint sitting; budget; parliamentary devices and committees",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 16,
+      "subject": "POLITY",
+      "topic": "Parliament III",
+      "coverage": "Anti-defection; party system; opposition; executive accountability; parliamentary privileges",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 17,
+      "subject": "POLITY",
+      "topic": "Supreme Court",
+      "coverage": "Composition; appointment; jurisdiction; independence; collegium; PIL; activism; review",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 18,
+      "subject": "POLITY",
+      "topic": "High Courts & tribunals",
+      "coverage": "High Courts; subordinate courts; tribunals; Lok Adalats; Gram Nyayalayas; reforms",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 19,
+      "subject": "POLITY",
+      "topic": "Governor",
+      "coverage": "Appointment; tenure; powers; discretion; pardoning; ordinances; Centre–State issues",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 20,
+      "subject": "POLITY",
+      "topic": "CM & State Council",
+      "coverage": "Appointment; powers; responsibility; Advocate General; state secretariat",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 21,
+      "subject": "POLITY",
+      "topic": "State Legislature",
+      "coverage": "Assembly/Council; composition; presiding officers; procedure; budget; privileges",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 22,
+      "subject": "POLITY",
+      "topic": "Federalism",
+      "coverage": "Legislative, administrative, financial relations; Inter-State Council; Zonal Councils; disputes",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 23,
+      "subject": "POLITY",
+      "topic": "Emergency provisions",
+      "coverage": "National, State and Financial Emergency; grounds; approval; effects; safeguards; President's Rule",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 24,
+      "subject": "POLITY",
+      "topic": "Panchayati Raj",
+      "coverage": "73rd Amendment; Gram Sabha; three-tier system; reservations; State Election/Finance Commissions",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 25,
+      "subject": "POLITY",
+      "topic": "Municipalities",
+      "coverage": "74th Amendment; urban bodies; metropolitan and district planning; local finance",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 26,
+      "subject": "POLITY",
+      "topic": "Constitutional bodies I",
+      "coverage": "Election Commission; UPSC/SPSC; Finance Commission; CAG",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 27,
+      "subject": "POLITY",
+      "topic": "Constitutional bodies II",
+      "coverage": "SC/ST/BC Commissions; linguistic minorities; GST Council",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 28,
+      "subject": "POLITY",
+      "topic": "Statutory bodies",
+      "coverage": "NHRC, CIC, CVC, CBI, Lokpal, NITI Aayog; regulators; constitutional vs statutory",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 29,
+      "subject": "POLITY",
+      "topic": "Governance",
+      "coverage": "RTI; citizen charters; e-governance; social audit; NGOs/SHGs; accountability; grievance redressal",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 30,
+      "subject": "POLITY",
+      "topic": "Electoral process",
+      "coverage": "RPA 1950/1951; electoral reforms; delimitation; parties; MCC; criminalisation",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 31,
+      "subject": "POLITY",
+      "topic": "Schedules & language",
+      "coverage": "Fifth/Sixth Schedules; tribal areas; special provisions; language and official language",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 32,
+      "subject": "POLITY",
+      "topic": "Federalism & current issues",
+      "coverage": "Cooperative/competitive federalism; commissions; public services; current constitutional issues",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 33,
+      "subject": "POLITY",
+      "topic": "Polity revision I",
+      "coverage": "Framework, rights, DPSP, duties, amendments, judiciary; 100 mixed MCQs",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 34,
+      "subject": "POLITY",
+      "topic": "Polity revision II",
+      "coverage": "Executive, Parliament, federalism, emergency, local government, bodies; PYQs and sectional test",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 1,
+      "subject": "HISTORY",
+      "topic": "Prehistory",
+      "coverage": "Palaeolithic, Mesolithic, Neolithic, Chalcolithic; archaeological and literary sources",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 2,
+      "subject": "HISTORY",
+      "topic": "Harappan civilisation",
+      "coverage": "Major sites; town planning; economy; society; religion; art; decline",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 3,
+      "subject": "HISTORY",
+      "topic": "Vedic age",
+      "coverage": "Early/Later Vedic; polity, society, economy, religion; comparison with Harappan",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 4,
+      "subject": "HISTORY",
+      "topic": "Mahajanapadas & religions",
+      "coverage": "Rise of Magadha; Jainism and Buddhism; doctrines, councils, spread, sects",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 5,
+      "subject": "HISTORY",
+      "topic": "Mauryan Empire",
+      "coverage": "Chandragupta; Ashoka; administration; economy; Dhamma; inscriptions; art; decline",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 6,
+      "subject": "HISTORY",
+      "topic": "Post-Mauryan India",
+      "coverage": "Indo-Greeks, Shakas, Kushanas, Satavahanas; trade, coins, Gandhara/Mathura",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 7,
+      "subject": "HISTORY",
+      "topic": "Weekly History review",
+      "coverage": "Revise Days 1–6; chronology/maps; 50–75 MCQs; PYQs",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 8,
+      "subject": "HISTORY",
+      "topic": "Gupta & post-Gupta",
+      "coverage": "Administration, society, science, literature, art; regional powers",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 9,
+      "subject": "HISTORY",
+      "topic": "Sangam & South India",
+      "coverage": "Sangam literature; Chera, Chola, Pandya; polity, economy, society",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 10,
+      "subject": "HISTORY",
+      "topic": "Ancient art & architecture",
+      "coverage": "Stupas, caves, temples; sculpture, paintings; Buddhist/Jain/Hindu traditions",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 11,
+      "subject": "HISTORY",
+      "topic": "Early medieval India",
+      "coverage": "Regional kingdoms; Rajputs; tripartite struggle; agrarian/social changes",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 12,
+      "subject": "HISTORY",
+      "topic": "Delhi Sultanate",
+      "coverage": "Mamluk, Khalji, Tughlaq, Sayyid, Lodi; administration and economy",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 13,
+      "subject": "HISTORY",
+      "topic": "Sultanate society & culture",
+      "coverage": "Bhakti/Sufi; society, literature, architecture; cultural interactions",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 14,
+      "subject": "HISTORY",
+      "topic": "Vijayanagara & Bahmani",
+      "coverage": "Deccan states; administration, economy, society, art and architecture",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 15,
+      "subject": "HISTORY",
+      "topic": "Mughals I",
+      "coverage": "Babur, Humayun, Akbar; expansion; mansabdari; revenue; religious policy",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 16,
+      "subject": "HISTORY",
+      "topic": "Mughals II & Marathas",
+      "coverage": "Jahangir, Shah Jahan, Aurangzeb; decline; regional states; Shivaji",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 17,
+      "subject": "HISTORY",
+      "topic": "Medieval society & economy",
+      "coverage": "Trade, crafts, towns, agrarian relations; Bhakti-Sufi traditions and literature",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 18,
+      "subject": "HISTORY",
+      "topic": "Architecture",
+      "coverage": "Nagara, Dravida, Vesara; Buddhist/Jain; Indo-Islamic and Mughal architecture",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 19,
+      "subject": "HISTORY",
+      "topic": "Painting & performing arts",
+      "coverage": "Painting schools; classical dances; music; theatre; puppetry",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 20,
+      "subject": "HISTORY",
+      "topic": "Literature & heritage",
+      "coverage": "Languages, philosophy, religious traditions, UNESCO sites, cultural institutions",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 21,
+      "subject": "HISTORY",
+      "topic": "European arrival",
+      "coverage": "Portuguese, Dutch, English, French; Carnatic Wars; Plassey and Buxar",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 22,
+      "subject": "HISTORY",
+      "topic": "British expansion",
+      "coverage": "Mysore, Marathas, Sikhs; subsidiary alliance; doctrine of lapse; annexations",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 23,
+      "subject": "HISTORY",
+      "topic": "Colonial constitutional changes",
+      "coverage": "1773–1858 Acts; administrative, judicial and revenue policies",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 24,
+      "subject": "HISTORY",
+      "topic": "Colonial economy",
+      "coverage": "Land revenue; deindustrialisation; drain; famines; tribal/peasant resistance",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 25,
+      "subject": "HISTORY",
+      "topic": "Socio-religious reform",
+      "coverage": "Brahmo, Arya, Prarthana, Ramakrishna, Aligarh, Theosophical movements",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 26,
+      "subject": "HISTORY",
+      "topic": "Revolt of 1857",
+      "coverage": "Causes, centres, leaders, nature, suppression, consequences; other uprisings",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 27,
+      "subject": "HISTORY",
+      "topic": "Nationalism before Gandhi",
+      "coverage": "INC; Moderates/Extremists; Swadeshi; Surat split; revolutionary nationalism",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 28,
+      "subject": "HISTORY",
+      "topic": "Gandhian era I",
+      "coverage": "Champaran, Kheda, Ahmedabad; Rowlatt; Jallianwala; Non-Cooperation; Khilafat",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 29,
+      "subject": "HISTORY",
+      "topic": "Gandhian era II",
+      "coverage": "Civil Disobedience; Dandi; Round Table Conferences; Poona Pact; GOI Act 1935",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 30,
+      "subject": "HISTORY",
+      "topic": "Towards independence",
+      "coverage": "Revolutionaries; HSRA; left; Bose/INA; Quit India; Cabinet Mission; Partition",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 31,
+      "subject": "HISTORY",
+      "topic": "Modern India themes",
+      "coverage": "Viceroys; leaders; press, education, women, workers, peasants and marginalised groups",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 32,
+      "subject": "HISTORY",
+      "topic": "World History I",
+      "coverage": "Industrial Revolution; capitalism, socialism, imperialism; German/Italian unification",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 33,
+      "subject": "HISTORY",
+      "topic": "World History II",
+      "coverage": "American and French Revolutions; causes, course, ideas and global impact",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 34,
+      "subject": "HISTORY",
+      "topic": "World History III",
+      "coverage": "World War I; Versailles; Russian Revolution; rise of communism",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 35,
+      "subject": "HISTORY",
+      "topic": "World History IV",
+      "coverage": "Great Depression; fascism/Nazism; World War II; causes and consequences",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 36,
+      "subject": "HISTORY",
+      "topic": "World History V",
+      "coverage": "Decolonisation in Asia/Africa; liberation movements; Cold War; Non-Aligned Movement",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 37,
+      "subject": "HISTORY",
+      "topic": "World History VI",
+      "coverage": "Post-war order; redrawing boundaries; global institutions; contemporary developments",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 38,
+      "subject": "HISTORY",
+      "topic": "Ancient & early medieval revision",
+      "coverage": "Timelines, maps, sources, dynasties, religions, art/culture; 100 MCQs",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 39,
+      "subject": "HISTORY",
+      "topic": "Medieval revision",
+      "coverage": "Sultanate, Vijayanagara, Bahmani, Mughals, Marathas, Bhakti-Sufi; PYQs",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 40,
+      "subject": "HISTORY",
+      "topic": "Modern revision I",
+      "coverage": "Europeans to 1857; Acts, Governor-Generals, expansion, economy and reform",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 41,
+      "subject": "HISTORY",
+      "topic": "Modern revision II",
+      "coverage": "1857–1947; movements, sessions, acts, leaders, chronology; 100 MCQs",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 42,
+      "subject": "HISTORY",
+      "topic": "Art & Culture revision",
+      "coverage": "Architecture, sculpture, painting, literature, dance, music and heritage",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 43,
+      "subject": "HISTORY",
+      "topic": "World History revision",
+      "coverage": "Cause-event-impact tables; ideologies; timelines; mains answer writing",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 44,
+      "subject": "HISTORY",
+      "topic": "History sectional test",
+      "coverage": "Full History test; analyse wrong, guessed and slow questions",
+      "status": "Not Started",
+      "confidence": null
+    },
+    {
+      "sourceNo": 45,
+      "subject": "HISTORY",
+      "topic": "Final mixed consolidation",
+      "coverage": "Polity + History weak areas; 100 mixed MCQs; one-page fact sheets",
+      "status": "Not Started",
+      "confidence": null
+    }
+  ],
+  "dailyPlans": [
+    {
+      "day": 1,
+      "date": "2026-12-07",
+      "weekday": "Monday",
+      "polityTopic": "Constitutional history",
+      "polityCoverage": "Regulating Act 1773; Pitt's India Act; Charter Acts; GOI Acts 1858, 1909, 1919, 1935; Independence Act 1947",
+      "historyTopic": "Prehistory",
+      "historyCoverage": "Palaeolithic, Mesolithic, Neolithic, Chalcolithic; archaeological and literary sources",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 2,
+      "date": "2026-12-08",
+      "weekday": "Tuesday",
+      "polityTopic": "Constitution-making",
+      "polityCoverage": "Constituent Assembly; committees; sources; salient features; nature of Constitution",
+      "historyTopic": "Harappan civilisation",
+      "historyCoverage": "Major sites; town planning; economy; society; religion; art; decline",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 3,
+      "date": "2026-12-09",
+      "weekday": "Wednesday",
+      "polityTopic": "Preamble & Union",
+      "polityCoverage": "Preamble keywords, objectives, amendments and cases; Union and territory; state reorganisation",
+      "historyTopic": "Vedic age",
+      "historyCoverage": "Early/Later Vedic; polity, society, economy, religion; comparison with Harappan",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 4,
+      "date": "2026-12-10",
+      "weekday": "Thursday",
+      "polityTopic": "Citizenship",
+      "polityCoverage": "Constitutional provisions; Citizenship Act; acquisition, termination, OCI",
+      "historyTopic": "Mahajanapadas & religions",
+      "historyCoverage": "Rise of Magadha; Jainism and Buddhism; doctrines, councils, spread, sects",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 5,
+      "date": "2026-12-11",
+      "weekday": "Friday",
+      "polityTopic": "Fundamental Rights I",
+      "polityCoverage": "Articles 12–18; State; equality; non-discrimination; equal opportunity; untouchability; titles",
+      "historyTopic": "Mauryan Empire",
+      "historyCoverage": "Chandragupta; Ashoka; administration; economy; Dhamma; inscriptions; art; decline",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 6,
+      "date": "2026-12-12",
+      "weekday": "Saturday",
+      "polityTopic": "Fundamental Rights II",
+      "polityCoverage": "Articles 19–22; freedoms; reasonable restrictions; criminal protections; life and liberty; arrest",
+      "historyTopic": "Post-Mauryan India",
+      "historyCoverage": "Indo-Greeks, Shakas, Kushanas, Satavahanas; trade, coins, Gandhara/Mathura",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 7,
+      "date": "2026-12-13",
+      "weekday": "Sunday",
+      "polityTopic": "Weekly Polity review",
+      "polityCoverage": "Revise Days 1–6; 50–75 MCQs; PYQs; error log",
+      "historyTopic": "Weekly History review",
+      "historyCoverage": "Revise Days 1–6; chronology/maps; 50–75 MCQs; PYQs",
+      "practiceTarget": "Weekly consolidation/test + detailed error analysis",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 8,
+      "date": "2026-12-14",
+      "weekday": "Monday",
+      "polityTopic": "Fundamental Rights III",
+      "polityCoverage": "Articles 23–24; 25–28; 29–30; exploitation, religion, cultural and educational rights",
+      "historyTopic": "Gupta & post-Gupta",
+      "historyCoverage": "Administration, society, science, literature, art; regional powers",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 9,
+      "date": "2026-12-15",
+      "weekday": "Tuesday",
+      "polityTopic": "Remedies & writs",
+      "polityCoverage": "Article 32; writs; constitutional remedies; judicial review; basic structure; landmark cases",
+      "historyTopic": "Sangam & South India",
+      "historyCoverage": "Sangam literature; Chera, Chola, Pandya; polity, economy, society",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 10,
+      "date": "2026-12-16",
+      "weekday": "Wednesday",
+      "polityTopic": "DPSP & Duties",
+      "polityCoverage": "Articles 36–51; classification; implementation; FR conflict; Article 51A; amendments",
+      "historyTopic": "Ancient art & architecture",
+      "historyCoverage": "Stupas, caves, temples; sculpture, paintings; Buddhist/Jain/Hindu traditions",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 11,
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "polityTopic": "Amendment procedure",
+      "polityCoverage": "Article 368; types and procedure; major amendments; basic structure doctrine",
+      "historyTopic": "Early medieval India",
+      "historyCoverage": "Regional kingdoms; Rajputs; tripartite struggle; agrarian/social changes",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 12,
+      "date": "2026-12-18",
+      "weekday": "Friday",
+      "polityTopic": "President & Vice-President",
+      "polityCoverage": "Election, qualifications, term, impeachment, powers, ordinances, pardoning power",
+      "historyTopic": "Delhi Sultanate",
+      "historyCoverage": "Mamluk, Khalji, Tughlaq, Sayyid, Lodi; administration and economy",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 13,
+      "date": "2026-12-19",
+      "weekday": "Saturday",
+      "polityTopic": "PM & Council of Ministers",
+      "polityCoverage": "Appointment; powers; responsibility; Cabinet committees; Attorney General",
+      "historyTopic": "Sultanate society & culture",
+      "historyCoverage": "Bhakti/Sufi; society, literature, architecture; cultural interactions",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 14,
+      "date": "2026-12-20",
+      "weekday": "Sunday",
+      "polityTopic": "Parliament I",
+      "polityCoverage": "Lok Sabha/Rajya Sabha; composition; qualifications; presiding officers; sessions; privileges",
+      "historyTopic": "Vijayanagara & Bahmani",
+      "historyCoverage": "Deccan states; administration, economy, society, art and architecture",
+      "practiceTarget": "Weekly consolidation/test + detailed error analysis",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 15,
+      "date": "2026-12-21",
+      "weekday": "Monday",
+      "polityTopic": "Parliament II",
+      "polityCoverage": "Bills; money/financial bills; joint sitting; budget; parliamentary devices and committees",
+      "historyTopic": "Mughals I",
+      "historyCoverage": "Babur, Humayun, Akbar; expansion; mansabdari; revenue; religious policy",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 16,
+      "date": "2026-12-22",
+      "weekday": "Tuesday",
+      "polityTopic": "Parliament III",
+      "polityCoverage": "Anti-defection; party system; opposition; executive accountability; parliamentary privileges",
+      "historyTopic": "Mughals II & Marathas",
+      "historyCoverage": "Jahangir, Shah Jahan, Aurangzeb; decline; regional states; Shivaji",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 17,
+      "date": "2026-12-23",
+      "weekday": "Wednesday",
+      "polityTopic": "Supreme Court",
+      "polityCoverage": "Composition; appointment; jurisdiction; independence; collegium; PIL; activism; review",
+      "historyTopic": "Medieval society & economy",
+      "historyCoverage": "Trade, crafts, towns, agrarian relations; Bhakti-Sufi traditions and literature",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 18,
+      "date": "2026-12-24",
+      "weekday": "Thursday",
+      "polityTopic": "High Courts & tribunals",
+      "polityCoverage": "High Courts; subordinate courts; tribunals; Lok Adalats; Gram Nyayalayas; reforms",
+      "historyTopic": "Architecture",
+      "historyCoverage": "Nagara, Dravida, Vesara; Buddhist/Jain; Indo-Islamic and Mughal architecture",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 19,
+      "date": "2026-12-25",
+      "weekday": "Friday",
+      "polityTopic": "Governor",
+      "polityCoverage": "Appointment; tenure; powers; discretion; pardoning; ordinances; Centre–State issues",
+      "historyTopic": "Painting & performing arts",
+      "historyCoverage": "Painting schools; classical dances; music; theatre; puppetry",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 20,
+      "date": "2026-12-26",
+      "weekday": "Saturday",
+      "polityTopic": "CM & State Council",
+      "polityCoverage": "Appointment; powers; responsibility; Advocate General; state secretariat",
+      "historyTopic": "Literature & heritage",
+      "historyCoverage": "Languages, philosophy, religious traditions, UNESCO sites, cultural institutions",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 21,
+      "date": "2026-12-27",
+      "weekday": "Sunday",
+      "polityTopic": "State Legislature",
+      "polityCoverage": "Assembly/Council; composition; presiding officers; procedure; budget; privileges",
+      "historyTopic": "European arrival",
+      "historyCoverage": "Portuguese, Dutch, English, French; Carnatic Wars; Plassey and Buxar",
+      "practiceTarget": "Weekly consolidation/test + detailed error analysis",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 22,
+      "date": "2026-12-28",
+      "weekday": "Monday",
+      "polityTopic": "Federalism",
+      "polityCoverage": "Legislative, administrative, financial relations; Inter-State Council; Zonal Councils; disputes",
+      "historyTopic": "British expansion",
+      "historyCoverage": "Mysore, Marathas, Sikhs; subsidiary alliance; doctrine of lapse; annexations",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 23,
+      "date": "2026-12-29",
+      "weekday": "Tuesday",
+      "polityTopic": "Emergency provisions",
+      "polityCoverage": "National, State and Financial Emergency; grounds; approval; effects; safeguards; President's Rule",
+      "historyTopic": "Colonial constitutional changes",
+      "historyCoverage": "1773–1858 Acts; administrative, judicial and revenue policies",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 24,
+      "date": "2026-12-30",
+      "weekday": "Wednesday",
+      "polityTopic": "Panchayati Raj",
+      "polityCoverage": "73rd Amendment; Gram Sabha; three-tier system; reservations; State Election/Finance Commissions",
+      "historyTopic": "Colonial economy",
+      "historyCoverage": "Land revenue; deindustrialisation; drain; famines; tribal/peasant resistance",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 25,
+      "date": "2026-12-31",
+      "weekday": "Thursday",
+      "polityTopic": "Municipalities",
+      "polityCoverage": "74th Amendment; urban bodies; metropolitan and district planning; local finance",
+      "historyTopic": "Socio-religious reform",
+      "historyCoverage": "Brahmo, Arya, Prarthana, Ramakrishna, Aligarh, Theosophical movements",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 26,
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "polityTopic": "Constitutional bodies I",
+      "polityCoverage": "Election Commission; UPSC/SPSC; Finance Commission; CAG",
+      "historyTopic": "Revolt of 1857",
+      "historyCoverage": "Causes, centres, leaders, nature, suppression, consequences; other uprisings",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 27,
+      "date": "2027-01-02",
+      "weekday": "Saturday",
+      "polityTopic": "Constitutional bodies II",
+      "polityCoverage": "SC/ST/BC Commissions; linguistic minorities; GST Council",
+      "historyTopic": "Nationalism before Gandhi",
+      "historyCoverage": "INC; Moderates/Extremists; Swadeshi; Surat split; revolutionary nationalism",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 28,
+      "date": "2027-01-03",
+      "weekday": "Sunday",
+      "polityTopic": "Statutory bodies",
+      "polityCoverage": "NHRC, CIC, CVC, CBI, Lokpal, NITI Aayog; regulators; constitutional vs statutory",
+      "historyTopic": "Gandhian era I",
+      "historyCoverage": "Champaran, Kheda, Ahmedabad; Rowlatt; Jallianwala; Non-Cooperation; Khilafat",
+      "practiceTarget": "Weekly consolidation/test + detailed error analysis",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 29,
+      "date": "2027-01-04",
+      "weekday": "Monday",
+      "polityTopic": "Governance",
+      "polityCoverage": "RTI; citizen charters; e-governance; social audit; NGOs/SHGs; accountability; grievance redressal",
+      "historyTopic": "Gandhian era II",
+      "historyCoverage": "Civil Disobedience; Dandi; Round Table Conferences; Poona Pact; GOI Act 1935",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 30,
+      "date": "2027-01-05",
+      "weekday": "Tuesday",
+      "polityTopic": "Electoral process",
+      "polityCoverage": "RPA 1950/1951; electoral reforms; delimitation; parties; MCC; criminalisation",
+      "historyTopic": "Towards independence",
+      "historyCoverage": "Revolutionaries; HSRA; left; Bose/INA; Quit India; Cabinet Mission; Partition",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 31,
+      "date": "2027-01-06",
+      "weekday": "Wednesday",
+      "polityTopic": "Schedules & language",
+      "polityCoverage": "Fifth/Sixth Schedules; tribal areas; special provisions; language and official language",
+      "historyTopic": "Modern India themes",
+      "historyCoverage": "Viceroys; leaders; press, education, women, workers, peasants and marginalised groups",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 32,
+      "date": "2027-01-07",
+      "weekday": "Thursday",
+      "polityTopic": "Federalism & current issues",
+      "polityCoverage": "Cooperative/competitive federalism; commissions; public services; current constitutional issues",
+      "historyTopic": "World History I",
+      "historyCoverage": "Industrial Revolution; capitalism, socialism, imperialism; German/Italian unification",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 33,
+      "date": "2027-01-08",
+      "weekday": "Friday",
+      "polityTopic": "Polity revision I",
+      "polityCoverage": "Framework, rights, DPSP, duties, amendments, judiciary; 100 mixed MCQs",
+      "historyTopic": "World History II",
+      "historyCoverage": "American and French Revolutions; causes, course, ideas and global impact",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 34,
+      "date": "2027-01-09",
+      "weekday": "Saturday",
+      "polityTopic": "Polity revision II",
+      "polityCoverage": "Executive, Parliament, federalism, emergency, local government, bodies; PYQs and sectional test",
+      "historyTopic": "World History III",
+      "historyCoverage": "World War I; Versailles; Russian Revolution; rise of communism",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 35,
+      "date": "2027-01-10",
+      "weekday": "Sunday",
+      "polityTopic": "Polity revision: framework + rights",
+      "polityCoverage": "Revisit constitutional history, Constituent Assembly, Preamble, citizenship and Fundamental Rights; PYQs",
+      "historyTopic": "World History IV",
+      "historyCoverage": "Great Depression; fascism/Nazism; World War II; causes and consequences",
+      "practiceTarget": "Weekly consolidation/test + detailed error analysis",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 36,
+      "date": "2027-01-11",
+      "weekday": "Monday",
+      "polityTopic": "Polity revision: principles + amendments",
+      "polityCoverage": "DPSP, Fundamental Duties, amendment procedure, basic structure and landmark cases",
+      "historyTopic": "World History V",
+      "historyCoverage": "Decolonisation in Asia/Africa; liberation movements; Cold War; Non-Aligned Movement",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 37,
+      "date": "2027-01-12",
+      "weekday": "Tuesday",
+      "polityTopic": "Polity revision: Union executive",
+      "polityCoverage": "President, Vice-President, Prime Minister, Council of Ministers and Attorney General",
+      "historyTopic": "World History VI",
+      "historyCoverage": "Post-war order; redrawing boundaries; global institutions; contemporary developments",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 38,
+      "date": "2027-01-13",
+      "weekday": "Wednesday",
+      "polityTopic": "Polity revision: Parliament",
+      "polityCoverage": "Houses, presiding officers, bills, budget, committees, privileges and anti-defection",
+      "historyTopic": "Ancient & early medieval revision",
+      "historyCoverage": "Timelines, maps, sources, dynasties, religions, art/culture; 100 MCQs",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 39,
+      "date": "2027-01-14",
+      "weekday": "Thursday",
+      "polityTopic": "Polity revision: Judiciary",
+      "polityCoverage": "Supreme Court, High Courts, tribunals, judicial review, PIL and independence",
+      "historyTopic": "Medieval revision",
+      "historyCoverage": "Sultanate, Vijayanagara, Bahmani, Mughals, Marathas, Bhakti-Sufi; PYQs",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 40,
+      "date": "2027-01-15",
+      "weekday": "Friday",
+      "polityTopic": "Polity revision: State government",
+      "polityCoverage": "Governor, Chief Minister, State Council and State Legislature",
+      "historyTopic": "Modern revision I",
+      "historyCoverage": "Europeans to 1857; Acts, Governor-Generals, expansion, economy and reform",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 41,
+      "date": "2027-01-16",
+      "weekday": "Saturday",
+      "polityTopic": "Polity revision: Federalism",
+      "polityCoverage": "Centre–State relations, Inter-State Council, Zonal Councils, disputes and emergency",
+      "historyTopic": "Modern revision II",
+      "historyCoverage": "1857–1947; movements, sessions, acts, leaders, chronology; 100 MCQs",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 42,
+      "date": "2027-01-17",
+      "weekday": "Sunday",
+      "polityTopic": "Polity revision: Local government",
+      "polityCoverage": "Panchayats, municipalities, schedules and tribal administration",
+      "historyTopic": "Art & Culture revision",
+      "historyCoverage": "Architecture, sculpture, painting, literature, dance, music and heritage",
+      "practiceTarget": "Weekly consolidation/test + detailed error analysis",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 43,
+      "date": "2027-01-18",
+      "weekday": "Monday",
+      "polityTopic": "Polity revision: Constitutional bodies",
+      "polityCoverage": "ECI, UPSC/SPSC, Finance Commission, CAG, commissions and GST Council",
+      "historyTopic": "World History revision",
+      "historyCoverage": "Cause-event-impact tables; ideologies; timelines; mains answer writing",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 44,
+      "date": "2027-01-19",
+      "weekday": "Tuesday",
+      "polityTopic": "Polity revision: Governance & elections",
+      "polityCoverage": "RTI, accountability, e-governance, RPA, electoral reforms and political process",
+      "historyTopic": "History sectional test",
+      "historyCoverage": "Full History test; analyse wrong, guessed and slow questions",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 45,
+      "date": "2027-01-20",
+      "weekday": "Wednesday",
+      "polityTopic": "Polity sectional test",
+      "polityCoverage": "100 mixed questions; analyse wrong, guessed and slow questions",
+      "historyTopic": "Final mixed consolidation",
+      "historyCoverage": "Polity + History weak areas; 100 mixed MCQs; one-page fact sheets",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 46,
+      "date": "2027-01-21",
+      "weekday": "Thursday",
+      "polityTopic": "Polity weak-area repair",
+      "polityCoverage": "Revisit all topics marked Needs Revision; revise notes and solve targeted PYQs",
+      "historyTopic": "Ancient India revision",
+      "historyCoverage": "Prehistory to Mauryas; chronology, sites, religions, sources and maps",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 47,
+      "date": "2027-01-22",
+      "weekday": "Friday",
+      "polityTopic": "Polity final recall",
+      "polityCoverage": "Constitutional articles, schedules, amendments, bodies, cases and one-page sheets",
+      "historyTopic": "Ancient India revision",
+      "historyCoverage": "Post-Mauryan, Gupta, Sangam and early medieval; dynasties and cultural developments",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 48,
+      "date": "2027-01-23",
+      "weekday": "Saturday",
+      "polityTopic": "Polity full revision test",
+      "polityCoverage": "Timed sectional test + detailed error analysis",
+      "historyTopic": "Medieval India revision",
+      "historyCoverage": "Delhi Sultanate, Vijayanagara, Bahmani and regional kingdoms",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 49,
+      "date": "2027-01-24",
+      "weekday": "Sunday",
+      "polityTopic": "Polity final consolidation",
+      "polityCoverage": "Revise error log, marked pages and frequently confused provisions",
+      "historyTopic": "Medieval India revision",
+      "historyCoverage": "Mughals, Marathas, administration, society, economy and Bhakti-Sufi",
+      "practiceTarget": "Weekly consolidation/test + detailed error analysis",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 50,
+      "date": "2027-01-25",
+      "weekday": "Monday",
+      "polityTopic": "Polity buffer / backlog",
+      "polityCoverage": "Complete any pending topic from Polity Tracker",
+      "historyTopic": "Art & Culture revision",
+      "historyCoverage": "Architecture, sculpture, painting, literature, dance, music and heritage",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 51,
+      "date": "2027-01-26",
+      "weekday": "Tuesday",
+      "polityTopic": "Polity PYQ day",
+      "polityCoverage": "Topic-wise PYQs from the full Polity syllabus; classify recurring themes",
+      "historyTopic": "Modern India revision",
+      "historyCoverage": "European arrival, expansion, colonial policies, economy and reform movements",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 52,
+      "date": "2027-01-27",
+      "weekday": "Wednesday",
+      "polityTopic": "Polity rapid revision",
+      "polityCoverage": "Articles, constitutional bodies, powers, procedures and comparisons",
+      "historyTopic": "Modern India revision",
+      "historyCoverage": "1857, early nationalism, Moderates, Extremists, Swadeshi and revolutionaries",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 53,
+      "date": "2027-01-28",
+      "weekday": "Thursday",
+      "polityTopic": "Polity mixed practice",
+      "polityCoverage": "100 mixed MCQs + explanation-based review",
+      "historyTopic": "Modern India revision",
+      "historyCoverage": "Gandhian movements, constitutional developments and transfer of power",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 54,
+      "date": "2027-01-29",
+      "weekday": "Friday",
+      "polityTopic": "Polity final revision",
+      "polityCoverage": "Short notes, tables, landmark cases and weak areas",
+      "historyTopic": "World History revision",
+      "historyCoverage": "Revolutions, industrialisation, ideologies, unification and imperialism",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 55,
+      "date": "2027-01-30",
+      "weekday": "Saturday",
+      "polityTopic": "Polity final test",
+      "polityCoverage": "Timed test and final error-log review",
+      "historyTopic": "World History revision",
+      "historyCoverage": "World Wars, Russian Revolution, fascism, decolonisation and Cold War",
+      "practiceTarget": "20–30 MCQs + 5 PYQs + 15-min active recall",
+      "status": "Not Started",
+      "notes": null
+    },
+    {
+      "day": 56,
+      "date": "2027-01-31",
+      "weekday": "Sunday",
+      "polityTopic": "Polity wrap-up",
+      "polityCoverage": "Final active recall; ensure every tracker item is Completed or deliberately flagged",
+      "historyTopic": "History sectional test",
+      "historyCoverage": "Full History test; analyse wrong, guessed and slow questions",
+      "practiceTarget": "Weekly consolidation/test + detailed error analysis",
+      "status": "Not Started",
+      "notes": null
+    }
+  ]
+}

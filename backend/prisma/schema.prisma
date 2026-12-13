@@ -1,0 +1,168 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum StudyStatus {
+  NOT_STARTED
+  IN_PROGRESS
+  COMPLETED
+  NEEDS_REVISION
+}
+
+model Topic {
+  id         String      @id @default(cuid())
+  userId     String?
+  subject    String
+  sourceNo   Int
+  topic      String
+  coverage   String      @db.Text
+  status     StudyStatus @default(NOT_STARTED)
+  confidence Int?
+  revision1  DateTime?
+  revision2  DateTime?
+  notes      String?     @db.Text
+  createdAt  DateTime    @default(now())
+  updatedAt  DateTime    @updatedAt
+  user       User?       @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, subject, sourceNo])
+  @@index([userId, subject, status])
+}
+
+model DailyPlan {
+  id              String      @id @default(cuid())
+  userId          String?
+  day             Int
+  date            DateTime
+  weekday         String
+  polityTopic     String
+  polityCoverage  String      @db.Text
+  historyTopic    String
+  historyCoverage String      @db.Text
+  practiceTarget  String
+  status          StudyStatus @default(NOT_STARTED)
+  notes           String?     @db.Text
+  updatedAt       DateTime    @updatedAt
+  user            User?       @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, day])
+  @@unique([userId, date])
+}
+
+model Task {
+  id        String      @id @default(cuid())
+  userId    String?
+  title     String
+  subject   String?
+  dueDate   DateTime?
+  status    StudyStatus @default(NOT_STARTED)
+  notes     String?     @db.Text
+  deleted   Boolean     @default(false)
+  createdAt DateTime    @default(now())
+  updatedAt DateTime    @updatedAt
+  user      User?       @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, status, dueDate])
+}
+
+model StudySession {
+  id              String   @id @default(cuid())
+  userId          String
+  subject         String?
+  topic           String?
+  isBreak         Boolean  @default(false)
+  durationSeconds Int
+  completedAt     DateTime @default(now())
+  user            User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, completedAt])
+}
+
+model Note {
+  id        String         @id @default(cuid())
+  userId    String
+  subject   String?
+  title     String         @db.VarChar(200)
+  content   String         @db.Text
+  createdAt DateTime       @default(now())
+  updatedAt DateTime       @updatedAt
+  user      User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  revisions NoteRevision[]
+
+  @@index([userId, updatedAt])
+}
+
+model NoteRevision {
+  id        String   @id @default(cuid())
+  noteId    String
+  subject   String?
+  title     String   @db.VarChar(200)
+  content   String   @db.Text
+  savedAt   DateTime @default(now())
+  note      Note     @relation(fields: [noteId], references: [id], onDelete: Cascade)
+
+  @@index([noteId, savedAt])
+}
+
+model GoogleSheet {
+  id            String   @id @default(cuid())
+  userId        String?
+  name          String
+  spreadsheetId String
+  createdAt     DateTime @default(now())
+  user          User?    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, spreadsheetId])
+}
+
+model User {
+  id           String        @id @default(cuid())
+  email        String        @unique
+  passwordHash String
+  firstName       String? @db.VarChar(80)
+  lastName        String? @db.VarChar(80)
+  contactNumber   String? @db.VarChar(30)
+  examPreparation String? @db.VarChar(500)
+  studyPlaylistUrl String? @db.VarChar(1500)
+  createdAt    DateTime      @default(now())
+  sessions     Session[]
+  topics       Topic[]
+  dailyPlans   DailyPlan[]
+  tasks        Task[]
+  studySessions StudySession[]
+  notes         Note[]
+  googleSheets GoogleSheet[]
+  subjects     Subject[]
+}
+
+model Subject {
+  id        String   @id @default(cuid())
+  userId    String
+  key       String
+  name      String
+  nameKey   String
+  isSystem  Boolean  @default(false)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, key])
+  @@unique([userId, nameKey])
+  @@index([userId, name])
+}
+
+model Session {
+  tokenHash String   @id
+  userId    String
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([expiresAt])
+}

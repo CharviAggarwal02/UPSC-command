@@ -1,0 +1,83 @@
+.profile-trigger {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
+
+button.sheets-profile { border: 0; cursor: pointer; }
+.profile-trigger:focus-visible, button.sheets-profile:focus-visible { outline: 2px solid #ae80ed; outline-offset: 3px; border-radius: 6px; }
+
+.account-dialog {
+  width: min(440px, calc(100% - 28px));
+  max-height: calc(100dvh - 28px);
+  padding: 0;
+  border: 1px solid #e6d7f8;
+  border-radius: 18px;
+  background: #fcf8ff;
+  color: #281b41;
+  box-shadow: 0 20px 65px #25143665;
+}
+.account-dialog::backdrop { background: #21143479; backdrop-filter: blur(3px); }
+.account-dialog-content { padding: clamp(16px, 4vw, 24px); }
+.account-dialog-heading { display: flex; align-items: center; gap: 11px; }
+.account-dialog-heading h2 { margin: 0; font: 800 21px Manrope, sans-serif; }
+.account-dialog-icon, .account-dialog-close {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 11px;
+  background: #eddeff;
+  color: #602ca3;
+}
+.account-dialog-icon { width: 41px; height: 41px; }
+.account-dialog-close { width: 33px; height: 33px; margin-left: auto; border: 0; cursor: pointer; }
+.account-dialog-close:hover { background: #e4cffb; }
+.account-dialog-close:focus-visible { outline: 2px solid #8243c6; outline-offset: 2px; }
+.account-dialog-form fieldset { display: grid; gap: 10px; min-width: 0; margin: 14px 0 0; padding: 0; border: 0; }
+.account-dialog-form label { display: grid; gap: 4px; font-size: 12px; font-weight: 700; }
+.account-dialog-form :is(input, textarea) {
+  width: 100%;
+  min-height: 37px;
+  padding: 7px 9px;
+  border: 1px solid #d9caec;
+  border-radius: 8px;
+  background: #fff;
+  color: #281b41;
+  font: 14px 'DM Sans', sans-serif;
+}
+.account-dialog-form textarea { resize: vertical; }
+.account-dialog-form small { color: #615473; font-weight: 500; }
+.account-dialog-form :is(input, textarea, button):focus-visible { outline: 2px solid #8243c6; outline-offset: 2px; }
+.account-dialog-save {
+  justify-self: end;
+  min-height: 36px;
+  padding: 5px 18px;
+  border: 0;
+  border-radius: 8px;
+  background: #6931a8;
+  color: white;
+  font: 700 14px 'DM Sans', sans-serif;
+  cursor: pointer;
+}
+.account-dialog-save:disabled { opacity: .65; cursor: wait; }
+.account-dialog-error, .account-dialog-notice { margin: 8px 0 0; font-size: 13px; }
+.account-dialog-error { color: #951f4a; }
+.account-dialog-notice { color: #17663e; }
+.profile-display-name {
+  display: block;
+  overflow: hidden;
+  color: #f3eaff;
+  font-size: 11px;
+  font-weight: 750;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

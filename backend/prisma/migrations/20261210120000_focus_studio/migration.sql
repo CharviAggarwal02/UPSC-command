@@ -1,0 +1,2 @@
+ALTER TABLE "StudySession" ADD COLUMN "topic" TEXT,
+ADD COLUMN "isBreak" BOOLEAN NOT NULL DEFAULT false;

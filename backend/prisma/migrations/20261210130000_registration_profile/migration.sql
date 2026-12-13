@@ -1,0 +1,4 @@
+ALTER TABLE "User" ADD COLUMN "firstName" VARCHAR(80),
+ADD COLUMN "lastName" VARCHAR(80),
+ADD COLUMN "contactNumber" VARCHAR(30),
+ADD COLUMN "examPreparation" VARCHAR(500);
